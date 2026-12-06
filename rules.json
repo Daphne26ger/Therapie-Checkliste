@@ -1,5 +1,5 @@
 {
-  "source": "Therapie.xlsx",
+  "source": "Therapie3.xlsx",
   "source_headers": [
     "Beschwerden",
     "In / Out",
@@ -22,37 +22,42 @@
       "therapy": "VT Ernährung bei Osteoporose"
     },
     {
-      "condition": "Aneurysma",
+      "condition": "Aneurysma: thorakal (thorakal: m 4, w 3,5; abd: m 3, w 2,5)",
       "direction": "Out",
       "therapy": "Massagen"
     },
     {
-      "condition": "Aneurysma",
+      "condition": "Aneurysma: thorakal (thorakal: m 4, w 3,5; abd: m 3, w 2,5)",
       "direction": "Out",
       "therapy": "Hydrojet"
     },
     {
-      "condition": "Aneurysma",
+      "condition": "Aneurysma: thorakal (thorakal: m 4, w 3,5; abd: m 3, w 2,5)",
       "direction": "Out",
       "therapy": "Pilates"
     },
     {
-      "condition": "Aneurysma",
+      "condition": "Aneurysma: thorakal (thorakal: m 4, w 3,5; abd: m 3, w 2,5)",
       "direction": "Out",
       "therapy": "KG im Wasser"
     },
     {
-      "condition": "Aneurysma",
+      "condition": "Aneurysma: thorakal (thorakal: m 4, w 3,5; abd: m 3, w 2,5)",
       "direction": "Out",
       "therapy": "WS im Trocken"
     },
     {
-      "condition": "Aneurysma",
+      "condition": "Aneurysma: thorakal (thorakal: m 4, w 3,5; abd: m 3, w 2,5)",
       "direction": "Out",
       "therapy": "Fango?"
     },
     {
-      "condition": "Aneurysma",
+      "condition": "Aneurysma: thorakal (thorakal: m 4, w 3,5; abd: m 3, w 2,5)",
+      "direction": "Out",
+      "therapy": "Ergometer? HF muss <120!"
+    },
+    {
+      "condition": "Aneurysma: thorakal (thorakal: m 4, w 3,5; abd: m 3, w 2,5)",
       "direction": "Out",
       "therapy": "Knie Hüft im Trocken"
     },
@@ -70,6 +75,11 @@
       "condition": "Antikoagulation",
       "direction": "Out",
       "therapy": "Hydrojet?"
+    },
+    {
+      "condition": "Antikoagulation",
+      "direction": "Out",
+      "therapy": "Interferenzstrom"
     },
     {
       "condition": "Aortenklappeninsuffizienz - und stenose",
@@ -90,6 +100,36 @@
       "condition": "Aortenklappeninsuffizienz - und stenose",
       "direction": "In",
       "therapy": "Hasi"
+    },
+    {
+      "condition": "Asthma ohne inh. Tx mit stabiler Atemsituation",
+      "direction": "Out",
+      "therapy": "Bodypleth."
+    },
+    {
+      "condition": "Asthma ohne inh. Tx mit stabiler Atemsituation",
+      "direction": "In",
+      "therapy": "Inhalation sole"
+    },
+    {
+      "condition": "Asthma ohne inh. Tx mit stabiler Atemsituation",
+      "direction": "In",
+      "therapy": "Atemgymnastik?"
+    },
+    {
+      "condition": "Asthma unter inh. Tx",
+      "direction": "In",
+      "therapy": "Bodypleth."
+    },
+    {
+      "condition": "Asthma unter inh. Tx",
+      "direction": "In",
+      "therapy": "Inhalation sole"
+    },
+    {
+      "condition": "Asthma unter inh. Tx",
+      "direction": "In",
+      "therapy": "Atemgymnastik?"
     },
     {
       "condition": "ausgeprägte Skoliose",
@@ -132,6 +172,41 @@
       "therapy": "Reduktionskost + Einweisung"
     },
     {
+      "condition": "COPD ohne inh. Tx mit stabiler Atemsituation",
+      "direction": "Out",
+      "therapy": "Bodypleth."
+    },
+    {
+      "condition": "COPD ohne inh. Tx mit stabiler Atemsituation",
+      "direction": "In",
+      "therapy": "Inhalation sole"
+    },
+    {
+      "condition": "COPD ohne inh. Tx mit stabiler Atemsituation",
+      "direction": "In",
+      "therapy": "Atemgymnastik?"
+    },
+    {
+      "condition": "COPD unter inh. Tx",
+      "direction": "In",
+      "therapy": "Bodypleth."
+    },
+    {
+      "condition": "COPD unter inh. Tx",
+      "direction": "In",
+      "therapy": "Inhalation sole"
+    },
+    {
+      "condition": "COPD unter inh. Tx",
+      "direction": "In",
+      "therapy": "Atemgymnastik?"
+    },
+    {
+      "condition": "Cortisontherapie",
+      "direction": "In",
+      "therapy": "VT Ernährung bei Osteoporose"
+    },
+    {
       "condition": "dekompensierte Hernien",
       "direction": "Out",
       "therapy": "KG im Wasser"
@@ -160,6 +235,16 @@
       "condition": "DM + Schulungsbedarf",
       "direction": "In",
       "therapy": "Diabetikerschulung"
+    },
+    {
+      "condition": "Ellenbogen",
+      "direction": "In",
+      "therapy": "Ultraschall"
+    },
+    {
+      "condition": "Ellenbogen",
+      "direction": "In",
+      "therapy": "Phonophorese"
     },
     {
       "condition": "frisch Fx (in 1,5 mo)",
@@ -252,6 +337,11 @@
       "therapy": "kleine Gruppe: Knie Hüft im Trocken"
     },
     {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Hochvolt"
+    },
+    {
       "condition": "frisch Knie-TEP (in 3 mo)",
       "direction": "In",
       "therapy": "nicht fahrtuchtig, mit 2 UAGS"
@@ -320,6 +410,16 @@
       "condition": "frisch Knie-TEP (in 3 mo)",
       "direction": "In",
       "therapy": "kleine Gruppe: Knie Hüft im Trocken"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Ultraschall"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Phonophorese"
     },
     {
       "condition": "frisch OP",
@@ -492,6 +592,11 @@
       "therapy": "Wasser"
     },
     {
+      "condition": "Hormontherapie",
+      "direction": "In",
+      "therapy": "VT Ernährung bei Osteoporose"
+    },
+    {
       "condition": "Hüft mit BE",
       "direction": "In",
       "therapy": "kleine Gruppe: Knie Hüft im Trocken"
@@ -509,6 +614,11 @@
     {
       "condition": "Hüft mit BE",
       "direction": "Out",
+      "therapy": "Laufband"
+    },
+    {
+      "condition": "Hüft mit BE",
+      "direction": "Out",
       "therapy": "Nordic Walking"
     },
     {
@@ -522,9 +632,24 @@
       "therapy": "Einzelnbehandlung"
     },
     {
+      "condition": "Hüft mit BE",
+      "direction": "In",
+      "therapy": "Hochvolt"
+    },
+    {
       "condition": "Hüft ohne BE",
       "direction": "In",
       "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "Hüft mit BE",
+      "direction": "In",
+      "therapy": "kurzer Fuß"
+    },
+    {
+      "condition": "Hüft ohne BE",
+      "direction": "In",
+      "therapy": "kurzer Fuß"
     },
     {
       "condition": "Hüft ohne BE",
@@ -537,6 +662,11 @@
       "therapy": "klassische Massage"
     },
     {
+      "condition": "Hüft ohne BE",
+      "direction": "In",
+      "therapy": "Hochvolt"
+    },
+    {
       "condition": "Hüft-TEP",
       "direction": "Out",
       "therapy": "Bewegungstherapie"
@@ -545,6 +675,11 @@
       "condition": "Hüft-TEP",
       "direction": "Out",
       "therapy": "Aroha"
+    },
+    {
+      "condition": "Hüft-TEP",
+      "direction": "Out",
+      "therapy": "Hochvolt"
     },
     {
       "condition": "HWS + Triggerpunkt",
@@ -587,9 +722,29 @@
       "therapy": "Einzelnbehandlung"
     },
     {
+      "condition": "HWS mit BE",
+      "direction": "In",
+      "therapy": "Rückenschwimmen"
+    },
+    {
+      "condition": "HWS mit BE",
+      "direction": "In",
+      "therapy": "TENS"
+    },
+    {
       "condition": "HWS ohne BE",
       "direction": "In",
       "therapy": "Rückenschuhle"
+    },
+    {
+      "condition": "HWS ohne BE",
+      "direction": "In",
+      "therapy": "TENS"
+    },
+    {
+      "condition": "HWS ohne BE",
+      "direction": "In",
+      "therapy": "Rückenschwimmen"
     },
     {
       "condition": "HWS ohne BE",
@@ -615,6 +770,11 @@
       "condition": "Hypertonie",
       "direction": "Out",
       "therapy": "Fango"
+    },
+    {
+      "condition": "Knie mit BE",
+      "direction": "Out",
+      "therapy": "Laufband"
     },
     {
       "condition": "Knie mit BE",
@@ -647,6 +807,16 @@
       "therapy": "kleine Gruppe: Knie Hüft im Wasser"
     },
     {
+      "condition": "Knie mit BE",
+      "direction": "In",
+      "therapy": "Ultraschall"
+    },
+    {
+      "condition": "Knie mit BE",
+      "direction": "In",
+      "therapy": "Phonophorese"
+    },
+    {
       "condition": "Knie mit BE (Flexion <90)",
       "direction": "In",
       "therapy": "Motorschiene"
@@ -655,6 +825,16 @@
       "condition": "Knie ohne BE",
       "direction": "In",
       "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Knie mit BE",
+      "direction": "In",
+      "therapy": "kurzer Fuß"
+    },
+    {
+      "condition": "Knie ohne BE",
+      "direction": "In",
+      "therapy": "kurzer Fuß"
     },
     {
       "condition": "Knie ohne BE",
@@ -667,6 +847,16 @@
       "therapy": "klassische Massage"
     },
     {
+      "condition": "Knie ohne BE",
+      "direction": "In",
+      "therapy": "Ultraschall"
+    },
+    {
+      "condition": "Knie ohne BE",
+      "direction": "In",
+      "therapy": "Phonophorese"
+    },
+    {
       "condition": "Knie-TEP",
       "direction": "Out",
       "therapy": "Bewegungstherapie"
@@ -675,6 +865,16 @@
       "condition": "Knie-TEP",
       "direction": "Out",
       "therapy": "Aroha"
+    },
+    {
+      "condition": "Knie-TEP",
+      "direction": "Out",
+      "therapy": "Ultraschall"
+    },
+    {
+      "condition": "Knie-TEP",
+      "direction": "Out",
+      "therapy": "Phonophorese"
     },
     {
       "condition": "Lipödem",
@@ -702,9 +902,24 @@
       "therapy": "kleine Gruppe: WS im Wasser"
     },
     {
+      "condition": "LWS mit BE",
+      "direction": "In",
+      "therapy": "Rückenschwimmen"
+    },
+    {
+      "condition": "LWS mit BE",
+      "direction": "In",
+      "therapy": "Interferenzstrom"
+    },
+    {
       "condition": "LWS ohne BE",
       "direction": "In",
       "therapy": "Rückenschuhle"
+    },
+    {
+      "condition": "LWS ohne BE",
+      "direction": "In",
+      "therapy": "Rückenschwimmen"
     },
     {
       "condition": "LWS ohne BE",
@@ -720,6 +935,21 @@
       "condition": "LWS ohne BE",
       "direction": "In",
       "therapy": "klassische Massage"
+    },
+    {
+      "condition": "LWS ohne BE",
+      "direction": "In",
+      "therapy": "Interferenzstrom"
+    },
+    {
+      "condition": "LWS mit BE",
+      "direction": "In",
+      "therapy": "kurzer Fuß"
+    },
+    {
+      "condition": "LWS ohne BE",
+      "direction": "In",
+      "therapy": "kurzer Fuß"
     },
     {
       "condition": "Lymphödem",
@@ -750,6 +980,36 @@
       "condition": "Metallimplantat",
       "direction": "Out",
       "therapy": "Zellenbad"
+    },
+    {
+      "condition": "Metallimplantat",
+      "direction": "Out",
+      "therapy": "Ultraschall"
+    },
+    {
+      "condition": "Metallimplantat",
+      "direction": "Out",
+      "therapy": "Phonophorese"
+    },
+    {
+      "condition": "Metallimplantat",
+      "direction": "Out",
+      "therapy": "Interferenzstrom"
+    },
+    {
+      "condition": "Metallimplantat",
+      "direction": "Out",
+      "therapy": "Galvanisation"
+    },
+    {
+      "condition": "Metallimplantat",
+      "direction": "Out",
+      "therapy": "Stangerbad"
+    },
+    {
+      "condition": "Metallimplantat",
+      "direction": "Out",
+      "therapy": "Hochvolt"
     },
     {
       "condition": "mit Gehstützen",
@@ -822,6 +1082,26 @@
       "therapy": "Bewegungstherapie"
     },
     {
+      "condition": "pAVK ab Stadium IIb",
+      "direction": "Out",
+      "therapy": "Galvanisation"
+    },
+    {
+      "condition": "pAVK ab Stadium IIb",
+      "direction": "Out",
+      "therapy": "Stangerbad"
+    },
+    {
+      "condition": "pAVK ab Stadium IIb",
+      "direction": "Out",
+      "therapy": "Laufband"
+    },
+    {
+      "condition": "pAVK ab Stadium IIb",
+      "direction": "Out",
+      "therapy": "Ergometer?"
+    },
+    {
       "condition": "PNP der Hände oder Füße",
       "direction": "In",
       "therapy": "Kiesbox"
@@ -845,6 +1125,11 @@
       "condition": "Raucher",
       "direction": "In",
       "therapy": "VT Ernährung bei Osteoporose"
+    },
+    {
+      "condition": "Rheuma",
+      "direction": "In",
+      "therapy": "Stangerbad"
     },
     {
       "condition": "Schulter mit BE",
@@ -897,6 +1182,21 @@
       "therapy": "MTT"
     },
     {
+      "condition": "Sprunggelenk mit BE",
+      "direction": "Out",
+      "therapy": "Walking"
+    },
+    {
+      "condition": "Sprunggelenk mit BE",
+      "direction": "Out",
+      "therapy": "Nordic Walking"
+    },
+    {
+      "condition": "Sprunggelenk mit BE",
+      "direction": "In",
+      "therapy": "kurzer Fuß"
+    },
+    {
       "condition": "starke Erkältung, Fieber, Infektion",
       "direction": "Out",
       "therapy": "klassische Massage"
@@ -905,6 +1205,16 @@
       "condition": "Statin",
       "direction": "In",
       "therapy": "gesunde Ernährung"
+    },
+    {
+      "condition": "Suizidgefahr",
+      "direction": "In",
+      "therapy": "Psychol. Gespräch"
+    },
+    {
+      "condition": "Suizidgefahr",
+      "direction": "Out",
+      "therapy": "Entspannungstherapie!"
     },
     {
       "condition": "Varikose",
@@ -950,33 +1260,13 @@
       "condition": "Z.n. Prostata-Ca.",
       "direction": "In",
       "therapy": "Hasi"
-    },
-    {
-      "condition": "Asthma unter inh. Tx",
-      "direction": "In",
-      "therapy": "Bodypleth."
-    },
-    {
-      "condition": "COPD unter inh. Tx",
-      "direction": "In",
-      "therapy": "Bodypleth."
-    },
-    {
-      "condition": "Asthma ohne inh. Tx mit stabiler Atemsituation",
-      "direction": "Out",
-      "therapy": "Bodypleth."
-    },
-    {
-      "condition": "COPD ohne inh. Tx mit stabiler Atemsituation",
-      "direction": "Out",
-      "therapy": "Bodypleth."
     }
   ],
   "stats": {
-    "records": 193,
-    "conditions": 66,
-    "in": 79,
-    "out": 114,
+    "records": 251,
+    "conditions": 73,
+    "in": 114,
+    "out": 137,
     "unclassified": 0
   }
 }
