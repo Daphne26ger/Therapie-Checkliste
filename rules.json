@@ -1,0 +1,702 @@
+{
+  "source": "Therapie.xlsx",
+  "source_headers": [
+    "Beschwerden",
+    "In / Out",
+    "Therapie"
+  ],
+  "records": [
+    {
+      "condition": "akuter Schub",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "akuter Schub",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "Alter > 50",
+      "direction": "In",
+      "therapy": "VT Ernährung bei Osteoporose"
+    },
+    {
+      "condition": "Aneurysma",
+      "direction": "Out",
+      "therapy": "Pilates"
+    },
+    {
+      "condition": "Aneurysma",
+      "direction": "Out",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "Aneurysma",
+      "direction": "Out",
+      "therapy": "WS im Trocken"
+    },
+    {
+      "condition": "Aneurysma",
+      "direction": "Out",
+      "therapy": "Fango?"
+    },
+    {
+      "condition": "Aneurysma",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Antikoagulation",
+      "direction": "In",
+      "therapy": "Marnitztherapie"
+    },
+    {
+      "condition": "Antikoagulation",
+      "direction": "Out",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "Aortenklappeninsuffizienz - und stenose",
+      "direction": "Out",
+      "therapy": "Laufband"
+    },
+    {
+      "condition": "Aortenklappeninsuffizienz - und stenose",
+      "direction": "Out",
+      "therapy": "Crosstrainer"
+    },
+    {
+      "condition": "Aortenklappeninsuffizienz - und stenose",
+      "direction": "Out",
+      "therapy": "Ergometer"
+    },
+    {
+      "condition": "Aortenklappeninsuffizienz - und stenose",
+      "direction": "In",
+      "therapy": "Hasi"
+    },
+    {
+      "condition": "ausgeprägte Skoliose",
+      "direction": "Out",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "Bänderrupturen (mit OP in 3 mo, ohne OP 1,5 mo)",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "Bänderrupturen (mit OP in 3 mo, ohne OP 1,5 mo)",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "Bänderrupturen (mit OP in 3 mo, ohne OP 1,5 mo)",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "BMI >25",
+      "direction": "In",
+      "therapy": "gesunde Ernährung"
+    },
+    {
+      "condition": "BMI >30",
+      "direction": "In",
+      "therapy": "gesunde Ernährung"
+    },
+    {
+      "condition": "BMI >30",
+      "direction": "In",
+      "therapy": "Adipositas-Programm"
+    },
+    {
+      "condition": "BMI >30",
+      "direction": "In",
+      "therapy": "Reduktionskost + Einweisung"
+    },
+    {
+      "condition": "dekompensierte Hernien",
+      "direction": "Out",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "dekompensierte Hernien",
+      "direction": "Out",
+      "therapy": "WS im Trocken"
+    },
+    {
+      "condition": "dekompensierte Hernien",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "dekompensierte Hernien",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "DM",
+      "direction": "In",
+      "therapy": "DM-Kost"
+    },
+    {
+      "condition": "DM + Schulungsbedarf",
+      "direction": "In",
+      "therapy": "Diabetikerschulung"
+    },
+    {
+      "condition": "frisch Fx (in 1,5 mo)",
+      "direction": "Out",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "frisch Fx (in 4 mo)",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "frisch Fx (in 4 mo)",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "frisch Fx (in 4 mo)",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "keine Adduktion, keine Innenrotation, Flexion bis 90 Grad"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Theraband"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "frisch OP",
+      "direction": "Out",
+      "therapy": "Massagen"
+    },
+    {
+      "condition": "frisch OP",
+      "direction": "Out",
+      "therapy": "Yoga"
+    },
+    {
+      "condition": "frisch OP",
+      "direction": "Out",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "frisch OP",
+      "direction": "Out",
+      "therapy": "WS im Trocken"
+    },
+    {
+      "condition": "frisch OP",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "frisch OP am Rumpf (in 4 mo)",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "frisch OP am Rumpf (in 4 mo)",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "frisch OP am Rumpf (in 4 mo)",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "frisch OP am WS und TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "frisch OP am WS und TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "frisch OP am WS und TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "frisch OP am WS und TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "Laufband"
+    },
+    {
+      "condition": "frisch TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "frisch TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "nicht fahrtuchtig, mit 2 UAGS"
+    },
+    {
+      "condition": "frisch Thrombose (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "frisch Thrombose (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "frisch Thrombose (in 3 mo)",
+      "direction": "Out",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "frischer MI",
+      "direction": "Out",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "Gangunsicherheit",
+      "direction": "Out",
+      "therapy": "Laufband"
+    },
+    {
+      "condition": "Gewicht > 120kg",
+      "direction": "Out",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "Gewicht > 150kg",
+      "direction": "Out",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "Gewicht > 150kg",
+      "direction": "Out",
+      "therapy": "Laufband"
+    },
+    {
+      "condition": "Gewicht > 150kg",
+      "direction": "Out",
+      "therapy": "Crosstrainer"
+    },
+    {
+      "condition": "Gewicht > 150kg",
+      "direction": "Out",
+      "therapy": "Hasi"
+    },
+    {
+      "condition": "Gicht / Allopurinol",
+      "direction": "In",
+      "therapy": "VT Gicht"
+    },
+    {
+      "condition": "Harninkontinenz, Epilepsie in 24 mo. Pilzinfektion",
+      "direction": "Out",
+      "therapy": "Wasser"
+    },
+    {
+      "condition": "Hüft mit BE",
+      "direction": "Out",
+      "therapy": "Walking"
+    },
+    {
+      "condition": "Hüft mit BE",
+      "direction": "Out",
+      "therapy": "Nordic Walking"
+    },
+    {
+      "condition": "Hüft mit BE",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "Hüft ohne BE",
+      "direction": "In",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Huft-TEP",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "Huft-TEP",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "HWS + Triggerpunkt",
+      "direction": "",
+      "therapy": "HWS-Bahandlung, dann keine Massage und Hydrojet"
+    },
+    {
+      "condition": "HWS mit BE",
+      "direction": "Out",
+      "therapy": "Ergometer?"
+    },
+    {
+      "condition": "HWS mit BE",
+      "direction": "In",
+      "therapy": "Info bei Rückenschwimmen geben"
+    },
+    {
+      "condition": "HWS mit BE",
+      "direction": "In",
+      "therapy": "Rückenschuhle"
+    },
+    {
+      "condition": "HWS mit BE",
+      "direction": "In",
+      "therapy": "Schulter Arm Gymnastik"
+    },
+    {
+      "condition": "HWS ohne BE",
+      "direction": "In",
+      "therapy": "Rückenschuhle"
+    },
+    {
+      "condition": "HWS ohne BE",
+      "direction": "In",
+      "therapy": "Schulter Arm Gymnastik"
+    },
+    {
+      "condition": "Hypertonie",
+      "direction": "Out",
+      "therapy": "Fango"
+    },
+    {
+      "condition": "Knie mit BE",
+      "direction": "Out",
+      "therapy": "Walking"
+    },
+    {
+      "condition": "Knie mit BE",
+      "direction": "Out",
+      "therapy": "Nordic Walking"
+    },
+    {
+      "condition": "Knie mit BE",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "Knie ohne BE",
+      "direction": "In",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Knie-TEP",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "Knie-TEP",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "Lipödem",
+      "direction": "In",
+      "therapy": "Lymphdrainage (Kompression muss vorhanden)"
+    },
+    {
+      "condition": "LWS mit BE",
+      "direction": "In",
+      "therapy": "Rückenschuhle"
+    },
+    {
+      "condition": "LWS ohne BE",
+      "direction": "In",
+      "therapy": "Rückenschuhle"
+    },
+    {
+      "condition": "Lymphödem",
+      "direction": "Out",
+      "therapy": "Zellenbad"
+    },
+    {
+      "condition": "Lymphödem",
+      "direction": "In",
+      "therapy": "Körnerbad"
+    },
+    {
+      "condition": "Lymphödem ab Grad 2",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "Mamma-Ca., Z.n. LND",
+      "direction": "Out",
+      "therapy": "Zellenbad (Arm)"
+    },
+    {
+      "condition": "Metallimplantat",
+      "direction": "Out",
+      "therapy": "Zellenbad"
+    },
+    {
+      "condition": "mit Gehstutzen",
+      "direction": "Out",
+      "therapy": "Gleichgewichtstraining"
+    },
+    {
+      "condition": "mit Gehstutzen",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "mit Gehstutzen",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "NYHA ab II",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "Onco Pat.",
+      "direction": "In",
+      "therapy": "Marnitztherapie"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "Out",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "In",
+      "therapy": "Kleinegruppe"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "In",
+      "therapy": "Marnitztherapie"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "Out",
+      "therapy": "Pilates"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "Out",
+      "therapy": "WS im Trocken"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "PNP der Hände oder Füße",
+      "direction": "In",
+      "therapy": "Kiesbox"
+    },
+    {
+      "condition": "Polyarthrosen der Hände oder Füße",
+      "direction": "In",
+      "therapy": "Kiesbox"
+    },
+    {
+      "condition": "Psoriasis",
+      "direction": "In",
+      "therapy": "Solebad / Ölbad"
+    },
+    {
+      "condition": "Raucher",
+      "direction": "In",
+      "therapy": "Nichtrauchertraining"
+    },
+    {
+      "condition": "Raucher",
+      "direction": "In",
+      "therapy": "VT Ernährung bei Osteoporose"
+    },
+    {
+      "condition": "Schulter mit BE",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "Schulter mit BE",
+      "direction": "Out",
+      "therapy": "Nordic Walking"
+    },
+    {
+      "condition": "Schulter mit BE",
+      "direction": "In",
+      "therapy": "Schulter Arm Gymnastik"
+    },
+    {
+      "condition": "Schulter mit BE (Abd <90)",
+      "direction": "Out",
+      "therapy": "Schulter Arm Gymnastik"
+    },
+    {
+      "condition": "Schulter mit BE (Abd <90)",
+      "direction": "In",
+      "therapy": "Motorschiene"
+    },
+    {
+      "condition": "Schulter ohne BE",
+      "direction": "In",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "Schulter-Nacken + KS",
+      "direction": "In",
+      "therapy": "HWS-Behandlung"
+    },
+    {
+      "condition": "senile Osteoporose",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "senile Osteoporose",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "Skoliose mit Cobb-Winkel > 30",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "starke Erkältung, Fieber, Infektion",
+      "direction": "Out",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "Statin",
+      "direction": "In",
+      "therapy": "gesunde Ernährung"
+    },
+    {
+      "condition": "TEP-AHB",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "TEP-AHB",
+      "direction": "Out",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "TEP-AHB",
+      "direction": "In",
+      "therapy": "Labor (Standard + CRP), Kuhlakku, Toilettenerhohung, Keilkissen, Aufgabe an Therapieplanung (Wassertherapie pausiert bis ...)"
+    },
+    {
+      "condition": "TEP-AHB",
+      "direction": "Out",
+      "therapy": "Pilates"
+    },
+    {
+      "condition": "TEP-AHB",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "TEP-AHB",
+      "direction": "Out",
+      "therapy": "Hasi"
+    },
+    {
+      "condition": "TEP-AHB",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Wasser"
+    },
+    {
+      "condition": "TEP-AHB",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Varikose",
+      "direction": "Out",
+      "therapy": "Zellenbad"
+    },
+    {
+      "condition": "Wirbelsäuleninstabilität ab Grad II",
+      "direction": "Out",
+      "therapy": "Pilates"
+    },
+    {
+      "condition": "Wirbelsäuleninstabilität ab Grad II",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "Wirbelsäuleninstabilität ab Grad II",
+      "direction": "Out",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "Wirbelsäuleninstabilität ab Grad II",
+      "direction": "Out",
+      "therapy": "WS im Trocken"
+    },
+    {
+      "condition": "Wirbelsäuleninstabilität ab Grad II",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "Wirbelsäuleninstabilität ab Grad II",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "WS-AHB",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "WS-AHB",
+      "direction": "Out",
+      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Z.n. Prostata-Ca.",
+      "direction": "Out",
+      "therapy": "Ergometer"
+    },
+    {
+      "condition": "Z.n. Prostata-Ca.",
+      "direction": "In",
+      "therapy": "Hasi"
+    }
+  ],
+  "stats": {
+    "records": 137,
+    "conditions": 65,
+    "in": 41,
+    "out": 95,
+    "unclassified": 1
+  }
+}
