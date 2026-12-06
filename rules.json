@@ -24,6 +24,16 @@
     {
       "condition": "Aneurysma",
       "direction": "Out",
+      "therapy": "Massagen"
+    },
+    {
+      "condition": "Aneurysma",
+      "direction": "Out",
+      "therapy": "Hydrojet"
+    },
+    {
+      "condition": "Aneurysma",
+      "direction": "Out",
       "therapy": "Pilates"
     },
     {
@@ -55,6 +65,11 @@
       "condition": "Antikoagulation",
       "direction": "Out",
       "therapy": "klassische Massage"
+    },
+    {
+      "condition": "Antikoagulation",
+      "direction": "Out",
+      "therapy": "Hydrojet?"
     },
     {
       "condition": "Aortenklappeninsuffizienz - und stenose",
@@ -172,6 +187,86 @@
       "therapy": "keine Adduktion, keine Innenrotation, Flexion bis 90 Grad"
     },
     {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "nicht fahrtuchtig, mit 2 UAGS"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Gleichgewichtstraining"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Pilates"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Hasi"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "Labor (Standard + CRP), Kuhlakku, Toilettenerhohung, Keilkissen, Aufgabe an Therapieplanung (Wassertherapie pausiert bis ...)"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Wasser"
+    },
+    {
+      "condition": "frisch Huft-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "nicht fahrtuchtig, mit 2 UAGS"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
+    },
+    {
       "condition": "frisch Knie-TEP (in 3 mo)",
       "direction": "Out",
       "therapy": "Theraband"
@@ -180,6 +275,51 @@
       "condition": "frisch Knie-TEP (in 3 mo)",
       "direction": "Out",
       "therapy": "MTT"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Gleichgewichtstraining"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Pilates"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Hasi"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "Out",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "Labor (Standard + CRP), Kuhlakku, Toilettenerhohung, Keilkissen, Aufgabe an Therapieplanung (Wassertherapie pausiert bis ...)"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Wasser"
+    },
+    {
+      "condition": "frisch Knie-TEP (in 3 mo)",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
     },
     {
       "condition": "frisch OP",
@@ -222,34 +362,69 @@
       "therapy": "Bewegungstherapie"
     },
     {
-      "condition": "frisch OP am WS und TEP (in 3 mo)",
+      "condition": "frisch OP an WS (in 3 mo)",
       "direction": "Out",
       "therapy": "MTT"
     },
     {
-      "condition": "frisch OP am WS und TEP (in 3 mo)",
+      "condition": "frisch OP an WS (in 3 mo)",
       "direction": "Out",
       "therapy": "MBOR"
     },
     {
-      "condition": "frisch OP am WS und TEP (in 3 mo)",
+      "condition": "frisch OP an WS (in 3 mo)",
       "direction": "Out",
       "therapy": "Bewegungstherapie"
     },
     {
-      "condition": "frisch OP am WS und TEP (in 3 mo)",
+      "condition": "frisch OP an WS (in 3 mo)",
       "direction": "In",
       "therapy": "Laufband"
     },
     {
-      "condition": "frisch TEP (in 3 mo)",
-      "direction": "Out",
-      "therapy": "MTT"
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "In",
+      "therapy": "Einzelnbehandlung"
     },
     {
-      "condition": "frisch TEP (in 3 mo)",
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Aroha"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Yoga"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Massagen"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
       "direction": "In",
-      "therapy": "nicht fahrtuchtig, mit 2 UAGS"
+      "therapy": "kleine Gruppe: WS im Trocken"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "In",
+      "therapy": "kleine Gruppe: WS im Wasser"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "In",
+      "therapy": "Labor (Standard + CRP), Aufgabe an Therapieplanung (Wassertherapie pausiert bis ...)"
     },
     {
       "condition": "frisch Thrombose (in 3 mo)",
@@ -288,6 +463,11 @@
     },
     {
       "condition": "Gewicht > 150kg",
+      "direction": "In",
+      "therapy": "Bemerkung an Therapeuten"
+    },
+    {
+      "condition": "Gewicht > 150kg",
       "direction": "Out",
       "therapy": "Laufband"
     },
@@ -313,6 +493,16 @@
     },
     {
       "condition": "Hüft mit BE",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Hüft mit BE",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Wasser"
+    },
+    {
+      "condition": "Hüft mit BE",
       "direction": "Out",
       "therapy": "Walking"
     },
@@ -327,23 +517,38 @@
       "therapy": "Aroha"
     },
     {
+      "condition": "Hüft mit BE",
+      "direction": "In",
+      "therapy": "Einzelnbehandlung"
+    },
+    {
+      "condition": "Hüft ohne BE",
+      "direction": "In",
+      "therapy": "KG im Wasser"
+    },
+    {
       "condition": "Hüft ohne BE",
       "direction": "In",
       "therapy": "Knie Hüft im Trocken"
     },
     {
-      "condition": "Huft-TEP",
+      "condition": "Hüft ohne BE",
+      "direction": "In",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "Hüft-TEP",
       "direction": "Out",
       "therapy": "Bewegungstherapie"
     },
     {
-      "condition": "Huft-TEP",
+      "condition": "Hüft-TEP",
       "direction": "Out",
       "therapy": "Aroha"
     },
     {
       "condition": "HWS + Triggerpunkt",
-      "direction": "",
+      "direction": "In",
       "therapy": "HWS-Bahandlung, dann keine Massage und Hydrojet"
     },
     {
@@ -367,6 +572,21 @@
       "therapy": "Schulter Arm Gymnastik"
     },
     {
+      "condition": "HWS mit BE",
+      "direction": "In",
+      "therapy": "kleine Gruppe: WS im Trocken"
+    },
+    {
+      "condition": "HWS mit BE",
+      "direction": "In",
+      "therapy": "kleine Gruppe: WS im Wasser"
+    },
+    {
+      "condition": "HWS mit BE",
+      "direction": "In",
+      "therapy": "Einzelnbehandlung"
+    },
+    {
       "condition": "HWS ohne BE",
       "direction": "In",
       "therapy": "Rückenschuhle"
@@ -375,6 +595,21 @@
       "condition": "HWS ohne BE",
       "direction": "In",
       "therapy": "Schulter Arm Gymnastik"
+    },
+    {
+      "condition": "HWS ohne BE",
+      "direction": "In",
+      "therapy": "klassische Massage"
+    },
+    {
+      "condition": "HWS ohne BE",
+      "direction": "In",
+      "therapy": "WS im Trocken"
+    },
+    {
+      "condition": "HWS ohne BE",
+      "direction": "In",
+      "therapy": "KG im Wasser"
     },
     {
       "condition": "Hypertonie",
@@ -397,9 +632,39 @@
       "therapy": "Aroha"
     },
     {
+      "condition": "Knie mit BE",
+      "direction": "In",
+      "therapy": "Einzelnbehandlung"
+    },
+    {
+      "condition": "Knie mit BE",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Knie mit BE",
+      "direction": "In",
+      "therapy": "kleine Gruppe: Knie Hüft im Wasser"
+    },
+    {
+      "condition": "Knie mit BE (Flexion <90)",
+      "direction": "In",
+      "therapy": "Motorschiene"
+    },
+    {
       "condition": "Knie ohne BE",
       "direction": "In",
       "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Knie ohne BE",
+      "direction": "In",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "Knie ohne BE",
+      "direction": "In",
+      "therapy": "klassische Massage"
     },
     {
       "condition": "Knie-TEP",
@@ -422,14 +687,49 @@
       "therapy": "Rückenschuhle"
     },
     {
+      "condition": "LWS mit BE",
+      "direction": "In",
+      "therapy": "Einzelnbehandlung"
+    },
+    {
+      "condition": "LWS mit BE",
+      "direction": "In",
+      "therapy": "kleine Gruppe: WS im Trocken"
+    },
+    {
+      "condition": "LWS mit BE",
+      "direction": "In",
+      "therapy": "kleine Gruppe: WS im Wasser"
+    },
+    {
       "condition": "LWS ohne BE",
       "direction": "In",
       "therapy": "Rückenschuhle"
     },
     {
+      "condition": "LWS ohne BE",
+      "direction": "In",
+      "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "LWS ohne BE",
+      "direction": "In",
+      "therapy": "WS im Trocken"
+    },
+    {
+      "condition": "LWS ohne BE",
+      "direction": "In",
+      "therapy": "klassische Massage"
+    },
+    {
       "condition": "Lymphödem",
       "direction": "Out",
       "therapy": "Zellenbad"
+    },
+    {
+      "condition": "Lymphödem",
+      "direction": "In",
+      "therapy": "Lymphdrainage (Kompression muss vorhanden)"
     },
     {
       "condition": "Lymphödem",
@@ -452,17 +752,17 @@
       "therapy": "Zellenbad"
     },
     {
-      "condition": "mit Gehstutzen",
+      "condition": "mit Gehstützen",
       "direction": "Out",
       "therapy": "Gleichgewichtstraining"
     },
     {
-      "condition": "mit Gehstutzen",
+      "condition": "mit Gehstützen",
       "direction": "Out",
       "therapy": "Knie Hüft im Trocken"
     },
     {
-      "condition": "mit Gehstutzen",
+      "condition": "mit Gehstützen",
       "direction": "Out",
       "therapy": "Aroha"
     },
@@ -510,6 +810,16 @@
       "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
       "direction": "Out",
       "therapy": "Knie Hüft im Trocken"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "Out",
+      "therapy": "MBOR"
+    },
+    {
+      "condition": "Osteoporose mit Fx / oder < -3 ohne Fx",
+      "direction": "Out",
+      "therapy": "Bewegungstherapie"
     },
     {
       "condition": "PNP der Hände oder Füße",
@@ -564,22 +874,22 @@
     {
       "condition": "Schulter ohne BE",
       "direction": "In",
+      "therapy": "Schulter Arm Gymnastik"
+    },
+    {
+      "condition": "Schulter ohne BE",
+      "direction": "In",
       "therapy": "KG im Wasser"
+    },
+    {
+      "condition": "Schulter ohne BE",
+      "direction": "In",
+      "therapy": "klassische Massage"
     },
     {
       "condition": "Schulter-Nacken + KS",
       "direction": "In",
       "therapy": "HWS-Behandlung"
-    },
-    {
-      "condition": "senile Osteoporose",
-      "direction": "Out",
-      "therapy": "MBOR"
-    },
-    {
-      "condition": "senile Osteoporose",
-      "direction": "Out",
-      "therapy": "Bewegungstherapie"
     },
     {
       "condition": "Skoliose mit Cobb-Winkel > 30",
@@ -595,46 +905,6 @@
       "condition": "Statin",
       "direction": "In",
       "therapy": "gesunde Ernährung"
-    },
-    {
-      "condition": "TEP-AHB",
-      "direction": "Out",
-      "therapy": "Aroha"
-    },
-    {
-      "condition": "TEP-AHB",
-      "direction": "Out",
-      "therapy": "KG im Wasser"
-    },
-    {
-      "condition": "TEP-AHB",
-      "direction": "In",
-      "therapy": "Labor (Standard + CRP), Kuhlakku, Toilettenerhohung, Keilkissen, Aufgabe an Therapieplanung (Wassertherapie pausiert bis ...)"
-    },
-    {
-      "condition": "TEP-AHB",
-      "direction": "Out",
-      "therapy": "Pilates"
-    },
-    {
-      "condition": "TEP-AHB",
-      "direction": "Out",
-      "therapy": "Knie Hüft im Trocken"
-    },
-    {
-      "condition": "TEP-AHB",
-      "direction": "Out",
-      "therapy": "Hasi"
-    },
-    {
-      "condition": "TEP-AHB",
-      "direction": "In",
-      "therapy": "kleine Gruppe: Knie Hüft im Wasser"
-    },
-    {
-      "condition": "TEP-AHB",
-      "direction": "In",
-      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
     },
     {
       "condition": "Varikose",
@@ -672,16 +942,6 @@
       "therapy": "Knie Hüft im Trocken"
     },
     {
-      "condition": "WS-AHB",
-      "direction": "Out",
-      "therapy": "Knie Hüft im Trocken"
-    },
-    {
-      "condition": "WS-AHB",
-      "direction": "Out",
-      "therapy": "kleine Gruppe: Knie Hüft im Trocken"
-    },
-    {
       "condition": "Z.n. Prostata-Ca.",
       "direction": "Out",
       "therapy": "Ergometer"
@@ -690,13 +950,33 @@
       "condition": "Z.n. Prostata-Ca.",
       "direction": "In",
       "therapy": "Hasi"
+    },
+    {
+      "condition": "Asthma unter inh. Tx",
+      "direction": "In",
+      "therapy": "Bodypleth."
+    },
+    {
+      "condition": "COPD unter inh. Tx",
+      "direction": "In",
+      "therapy": "Bodypleth."
+    },
+    {
+      "condition": "Asthma ohne inh. Tx mit stabiler Atemsituation",
+      "direction": "Out",
+      "therapy": "Bodypleth."
+    },
+    {
+      "condition": "COPD ohne inh. Tx mit stabiler Atemsituation",
+      "direction": "Out",
+      "therapy": "Bodypleth."
     }
   ],
   "stats": {
-    "records": 137,
-    "conditions": 65,
-    "in": 41,
-    "out": 95,
-    "unclassified": 1
+    "records": 193,
+    "conditions": 66,
+    "in": 79,
+    "out": 114,
+    "unclassified": 0
   }
 }
