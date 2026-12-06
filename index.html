@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f7f4">
+<title>Therapie｜治療項目勾選器</title>
+<style>
+:root{--bg:#f6f7f4;--card:#fff;--ink:#202821;--muted:#68736b;--line:#e2e7e0;--green:#256b4b;--green2:#eaf4ed;--red:#a34848;--red2:#fbefee;--shadow:0 8px 28px rgba(27,45,33,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.5}
+header{background:linear-gradient(135deg,#183f30,#286448);color:#fff;padding:30px 20px 26px}
+.wrap{max-width:1120px;margin:auto}header .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.78}h1{font-size:clamp(25px,4vw,36px);margin:6px 0 5px}header p{margin:0;color:#dbe9df}
+main{max-width:1120px;margin:22px auto;padding:0 18px 48px;display:grid;grid-template-columns:minmax(300px, .95fr) minmax(320px,1.05fr);gap:18px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.cardhead{padding:18px 20px 14px;border-bottom:1px solid var(--line)}.cardhead h2{font-size:18px;margin:0 0 4px}.sub{font-size:13px;color:var(--muted)}
+.body{padding:16px 20px 20px}
+.searchbox{position:relative;margin-bottom:12px}.searchbox input{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px 14px 12px 40px;font-size:15px;background:#fbfcfa;color:var(--ink);outline:none}.searchbox input:focus{border-color:#79a58a;box-shadow:0 0 0 3px #e7f1e9}.searchicon{position:absolute;left:14px;top:10px;color:var(--muted);font-size:18px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0 12px}.smallbtn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 10px;color:var(--muted);font-size:12px;cursor:pointer}.smallbtn:hover{border-color:#9ab9a3;color:var(--green)}
+.condition-list{display:grid;gap:7px;max-height:560px;overflow:auto;padding-right:4px}
+.condition{display:flex;align-items:flex-start;gap:10px;padding:10px 11px;border:1px solid var(--line);border-radius:11px;cursor:pointer;transition:.15s;background:#fff}.condition:hover{border-color:#a8c4af;background:#fbfdfb}.condition.selected{border-color:#75a98a;background:var(--green2)}.condition input{width:17px;height:17px;margin:2px 0 0;accent-color:var(--green);flex:0 0 auto}.condition span{font-size:14px;overflow-wrap:anywhere}
+.empty{padding:22px;text-align:center;color:var(--muted);font-size:14px}
+.result-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.count{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:28px;padding:0 9px;border-radius:99px;background:var(--green2);color:var(--green);font-weight:700;font-size:13px}
+.results{display:grid;gap:8px}.result-item{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1px solid #e1ebe3;background:#fbfdfb;border-radius:11px;font-size:14px}.result-item:before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:#e3f1e6;color:var(--green);font-weight:800;flex:0 0 auto}
+.placeholder{border:1px dashed var(--line);border-radius:12px;padding:26px 16px;text-align:center;color:var(--muted);font-size:14px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.primary{border:0;background:var(--green);color:white;border-radius:10px;padding:10px 14px;font-size:13px;font-weight:650;cursor:pointer}.primary:hover{background:#1c563b}
+details{margin-top:16px;border-top:1px solid var(--line);padding-top:13px}summary{font-size:13px;color:var(--muted);cursor:pointer;font-weight:600}.detail-list{display:grid;gap:6px;margin-top:10px}.detail-row{font-size:12px;color:var(--muted);padding:8px 10px;border-radius:8px;background:#f7f8f6}.detail-row b{color:var(--red);font-weight:650}
+.note{margin-top:16px;padding:12px 13px;background:#f8f5ec;border:1px solid #eee5cf;border-radius:11px;color:#76633b;font-size:12px}
+footer{max-width:1120px;margin:0 auto;padding:0 18px 28px;color:var(--muted);font-size:12px}
+.stats{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.stat{font-size:11px;border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:4px 9px;color:#e5f1e8}
+@media(max-width:800px){main{grid-template-columns:1fr;margin-top:14px}.condition-list{max-height:390px}header{padding:24px 18px}.body{padding:14px 15px 17px}.cardhead{padding:16px 15px 12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="eyebrow">Personalized therapy checklist</div>
+ <h1>治療項目勾選器</h1>
+ <p>搜尋並勾選個案條件，系統即時整合 In / Out 規則。</p>
+ <div class="stats"><span class="stat" id="statConditions">載入條件中</span><span class="stat" id="statRules">載入規則中</span></div>
+</div></header>
+<main>
+<section class="card">
+ <div class="cardhead"><h2>① 選擇疾病／症狀</h2><div class="sub">可輸入關鍵字搜尋，也可以同時勾選多個條件。</div></div>
+ <div class="body">
+  <div class="searchbox"><span class="searchicon">⌕</span><input id="search" type="search" placeholder="搜尋疾病或症狀…" autocomplete="off"></div>
+  <div class="toolbar"><span class="sub" id="selectedCount">尚未選擇條件</span><div><button class="smallbtn" id="selectVisible">全選搜尋結果</button> <button class="smallbtn" id="clearAll">清除</button></div></div>
+  <div class="condition-list" id="conditionList"><div class="empty">正在載入規則資料…</div></div>
+ </div>
+</section>
+<section class="card">
+ <div class="cardhead"><div class="result-top"><div><h2>② 最終建議項目</h2><div class="sub">只顯示有 In 規則、且沒有被任何已選條件 Out 的項目。</div></div><span class="count" id="resultCount">0</span></div></div>
+ <div class="body">
+  <div id="resultList" class="placeholder">請先在左側勾選疾病／症狀。</div>
+  <div class="actions"><button class="primary" id="copyBtn">複製建議清單</button><button class="smallbtn" id="resetBtn">重新選擇</button></div>
+  <details id="excludedDetails"><summary id="excludedSummary">查看被排除項目</summary><div id="excludedList" class="detail-list"></div></details>
+  <details id="unclassifiedDetails"><summary id="unclassifiedSummary">查看未標示 In / Out 的原始項目</summary><div id="unclassifiedList" class="detail-list"></div></details>
+  <div class="note">提醒：本網站忠實依照上傳的 Therapie.xlsx 規則整理資料；它不會自行判斷醫療適應症、禁忌或治療安全性。請由合格醫療專業人員審核原始規則後再用於實務。</div>
+ </div>
+</section>
+</main>
+<footer>資料來源：Therapie.xlsx · 本頁在瀏覽器端運算，不會將勾選內容傳送至伺服器。若要更新規則，請更新 rules.json 並重新發布網站。</footer>
+<script>
+let DATA=null, selected=new Set();
+const $=id=>document.getElementById(id);
+const unique=a=>[...new Set(a)];
+async function init(){
+ try{
+  const res=await fetch('./rules.json'); if(!res.ok) throw new Error('rules.json 載入失敗');
+  DATA=await res.json();
+  const conditions=unique(DATA.records.map(r=>r.condition).filter(Boolean));
+  $('statConditions').textContent=`${conditions.length} 個條件`;
+  $('statRules').textContent=`${DATA.records.length} 條原始規則`;
+  renderConditions(); updateResults();
+ }catch(e){$('conditionList').innerHTML='<div class="empty">無法載入規則資料。請確認 index.html 與 rules.json 放在同一資料夾，並透過網站伺服器開啟。</div>';}
+}
+function renderConditions(){
+ const q=$('search').value.trim().toLocaleLowerCase();
+ const conditions=unique(DATA.records.map(r=>r.condition).filter(Boolean)).filter(c=>c.toLocaleLowerCase().includes(q));
+ $('conditionList').innerHTML='';
+ if(!conditions.length){$('conditionList').innerHTML='<div class="empty">找不到符合的疾病／症狀。</div>';return;}
+ for(const c of conditions){
+  const label=document.createElement('label'); label.className='condition'+(selected.has(c)?' selected':'');
+  const input=document.createElement('input'); input.type='checkbox'; input.checked=selected.has(c);
+  input.addEventListener('change',()=>{input.checked?selected.add(c):selected.delete(c);renderConditions();updateResults();});
+  const span=document.createElement('span');span.textContent=c;
+  label.append(input,span);$('conditionList').append(label);
+ }
+}
+function updateResults(){
+ const chosen=DATA.records.filter(r=>selected.has(r.condition));
+ const included=unique(chosen.filter(r=>r.direction.toLowerCase()==='in'&&r.therapy).map(r=>r.therapy));
+ const excluded=unique(chosen.filter(r=>r.direction.toLowerCase()==='out'&&r.therapy).map(r=>r.therapy));
+ const final=included.filter(t=>!excluded.includes(t)).sort((a,b)=>a.localeCompare(b,'de'));
+ const unclassified=chosen.filter(r=>!['in','out'].includes(r.direction.toLowerCase()));
+ $('selectedCount').textContent=selected.size?`已選擇 ${selected.size} 個條件`:'尚未選擇條件';
+ $('resultCount').textContent=final.length;
+ const box=$('resultList');box.className=final.length?'results':'placeholder';box.innerHTML='';
+ if(!selected.size){box.textContent='請先在左側勾選疾病／症狀。'}
+ else if(!final.length){box.textContent='目前沒有符合的建議項目。'}
+ else final.forEach(t=>{const div=document.createElement('div');div.className='result-item';div.textContent=t;box.append(div);});
+ $('excludedSummary').textContent=`查看被排除項目（${excluded.length}）`;
+ $('excludedList').innerHTML='';
+ if(excluded.length){excluded.sort((a,b)=>a.localeCompare(b,'de')).forEach(t=>{const d=document.createElement('div');d.className='detail-row';d.innerHTML='<b>排除</b> · '+escapeHtml(t);$('excludedList').append(d);});}
+ else $('excludedList').innerHTML='<div class="detail-row">目前沒有排除項目。</div>';
+ $('unclassifiedSummary').textContent=`查看未標示 In / Out 的原始項目（${unclassified.length}）`;
+ $('unclassifiedList').innerHTML='';
+ if(unclassified.length) unclassified.forEach(r=>{const d=document.createElement('div');d.className='detail-row';d.textContent=`${r.condition}：${r.therapy}`;$('unclassifiedList').append(d);});
+ else $('unclassifiedList').innerHTML='<div class="detail-row">目前沒有此類項目。</div>';
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+$('search').addEventListener('input',renderConditions);
+$('clearAll').addEventListener('click',()=>{selected.clear();renderConditions();updateResults();});
+$('resetBtn').addEventListener('click',()=>{selected.clear();$('search').value='';renderConditions();updateResults();});
+$('selectVisible').addEventListener('click',()=>{const q=$('search').value.trim().toLocaleLowerCase();DATA.records.map(r=>r.condition).filter(Boolean).filter(c=>c.toLocaleLowerCase().includes(q)).forEach(c=>selected.add(c));renderConditions();updateResults();});
+$('copyBtn').addEventListener('click',async()=>{
+ const chosen=DATA.records.filter(r=>selected.has(r.condition));
+ const inc=unique(chosen.filter(r=>r.direction.toLowerCase()==='in').map(r=>r.therapy).filter(Boolean));
+ const out=unique(chosen.filter(r=>r.direction.toLowerCase()==='out').map(r=>r.therapy).filter(Boolean));
+ const result=inc.filter(t=>!out.includes(t)).sort((a,b)=>a.localeCompare(b,'de'));
+ const text=result.length?result.map(t=>'• '+t).join('\n'):'目前沒有符合的建議項目';
+ try{await navigator.clipboard.writeText(text);$('copyBtn').textContent='已複製！';setTimeout(()=>$('copyBtn').textContent='複製建議清單',1600);}
+ catch(e){window.prompt('請複製以下內容：',text);}
+});
+init();
+</script>
+</body>
+</html>
