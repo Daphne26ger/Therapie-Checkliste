@@ -1,5 +1,5 @@
 {
-  "source": "Therapie3.xlsx",
+  "source": "Therapie_4.xlsx",
   "source_headers": [
     "Beschwerden",
     "In / Out",
@@ -527,6 +527,41 @@
       "therapy": "Labor (Standard + CRP), Aufgabe an Therapieplanung (Wassertherapie pausiert bis ...)"
     },
     {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Fango"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Ergometer"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Elektrotherapie"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Zellenbad"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Interferenzstrom"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": "TENS"
+    },
+    {
+      "condition": "frisch OP an WS (in 3 mo)",
+      "direction": "Out",
+      "therapy": ""
+    },
+    {
       "condition": "frisch Thrombose (in 3 mo)",
       "direction": "Out",
       "therapy": "MTT"
@@ -540,6 +575,11 @@
       "condition": "frisch Thrombose (in 3 mo)",
       "direction": "Out",
       "therapy": "klassische Massage"
+    },
+    {
+      "condition": "frisch Thrombose (in 3 mo)",
+      "direction": "Out",
+      "therapy": "Fango"
     },
     {
       "condition": "frischer MI",
@@ -1032,6 +1072,11 @@
       "therapy": "MTT"
     },
     {
+      "condition": "NYHA ab II",
+      "direction": "Out",
+      "therapy": "Wassertherapie?"
+    },
+    {
       "condition": "Onco Pat.",
       "direction": "In",
       "therapy": "Marnitztherapie"
@@ -1147,6 +1192,11 @@
       "therapy": "Schulter Arm Gymnastik"
     },
     {
+      "condition": "Schulter mit BE",
+      "direction": "In",
+      "therapy": "Schulter Gruppe AHB"
+    },
+    {
       "condition": "Schulter mit BE (Abd <90)",
       "direction": "Out",
       "therapy": "Schulter Arm Gymnastik"
@@ -1260,13 +1310,23 @@
       "condition": "Z.n. Prostata-Ca.",
       "direction": "In",
       "therapy": "Hasi"
+    },
+    {
+      "condition": "Anti: Monoxifloxacin",
+      "direction": "Out",
+      "therapy": "MTT"
+    },
+    {
+      "condition": "Anti: Monoxifloxacin",
+      "direction": "In",
+      "therapy": "Theraband nur mit leichter Band!"
     }
   ],
   "stats": {
-    "records": 251,
-    "conditions": 73,
-    "in": 114,
-    "out": 137,
+    "records": 263,
+    "conditions": 74,
+    "in": 116,
+    "out": 147,
     "unclassified": 0
   }
 }
