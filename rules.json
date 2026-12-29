@@ -1319,8 +1319,9 @@
     {
       "condition": "Anti: Monoxifloxacin",
       "direction": "In",
-      "therapy": "Theraband nur mit leichter Band!"
+      "therapy": "Theraband nur mit leichtem Band!"
     }
+
   ],
   "stats": {
     "records": 263,
